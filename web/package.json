@@ -16,7 +16,7 @@
     "predev": "npm run dump-data && npm run copy-calc"
   },
   "dependencies": {
-    "katex": "^0.16.45",
+    "katex": "^0.18.2",
     "pyodide": "^0.29.3",
     "react": "^19.2.5",
     "react-dom": "^19.2.5"
